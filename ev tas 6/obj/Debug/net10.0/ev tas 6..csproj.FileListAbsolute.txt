@@ -1,0 +1,14 @@
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\obj\Debug\net10.0\ev tas 6..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\obj\Debug\net10.0\ev tas 6..AssemblyInfoInputs.cache
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\obj\Debug\net10.0\ev tas 6..AssemblyInfo.cs
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\obj\Debug\net10.0\ev tas 6..csproj.CoreCompileInputs.cache
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\bin\Debug\net10.0\ev tas 6..exe
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\bin\Debug\net10.0\ev tas 6..deps.json
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\bin\Debug\net10.0\ev tas 6..runtimeconfig.json
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\bin\Debug\net10.0\ev tas 6..dll
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\bin\Debug\net10.0\ev tas 6..pdb
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\obj\Debug\net10.0\ev tas 6..dll
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\obj\Debug\net10.0\refint\ev tas 6..dll
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\obj\Debug\net10.0\ev tas 6..pdb
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\obj\Debug\net10.0\ev tas 6..genruntimeconfig.cache
+C:\Users\omarm\source\repos\ev tas 6\ev tas 6\obj\Debug\net10.0\ref\ev tas 6..dll
